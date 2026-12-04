@@ -1,0 +1,239 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project 1</title>
+    <!-- logo -->
+    <link rel="stylesheet" href="asset/css/projectWebAutopsy-logo.css" />
+    <link rel="stylesheet" href="asset/css/projectWebAutopsy.css" />
+    <!-- performance -->
+    <link rel="stylesheet" href="asset/css/projectWebAutopsyPerformance.css" />
+    <!-- accesbility-->
+    <link rel="stylesheet" href="asset/css/projectWebAutopsyAccesbility.css" />
+    <!-- security -->
+     <link rel="stylesheet" href="asset/css/projectWebAutopsySecurity.css">
+     <!-- overview -->
+    <link rel="stylesheet" href="asset/css/projectWebAutopsy-overview.css" />
+    <!-- link google-font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- link font-boxicon -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- link font-awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- header -->
+
+    <header id="header">
+      <!-- logo -->
+      <div class="logo">
+        <div class="websiteLogo">
+          <div class="logo1"></div>
+          <div class="logo2"></div>
+          <div class="logo3"></div>
+          <div class="logo4"></div>
+        </div>
+        <!-- title -->
+        <h1 id="title">
+          W<span id="E-text">E</span>B <span id="A-text">A</span>UTO<span
+            id="P-text"
+            >P</span
+          >SY
+        </h1>
+      </div>
+
+      <form action="/api/audit" class="input-url"  id="desktopForm">
+        <input type="url" placeholder="Input your URL" required  name="website" class="inputURL" id="desktopURL"/>
+        <button type="submit" class="buttonSubmit" >Submit URL</button>
+      </form>
+
+      <div class="add-tools"></div>
+
+      <div class="add-tools-mobile">
+        <button
+          class="hamburger-menu"
+          commandfor="toolBox"
+          command="toggle-popover">
+          <i class="bx bx-menu" id="hamburgerIcon"></i>
+        </button>
+      </div>
+
+      <dialog class="toolBox" id="toolBox" popover="">
+        <p>Tools akan muncul di sini.</p>
+      </dialog>
+    </header>
+    <!-- ============ BODY / DASHBOARD ============ -->
+    <div class="content">
+      <aside class="aside">
+        <ul class="asidenya">
+          <li><button data-target="overviewSection">Overview</button></li>
+          <li><button data-target="performanceSection">Performance</button> </li>
+          <li><button data-target="accesbilitySection">Accesbility</button></li>
+          <li><button data-target="SEOSection">SEO</button></li>
+          <li><button data-target="mobileSection">Mobile</button></li>
+          <li><button data-target="ux-desainSection">Ux-Desain</button></li>
+          <li><button data-target="code-qualitySection">Code Quality</button></li>
+          <li><button data-target="priorityToFixSection">Priority To Fix </button></li>
+          <li><button data-target="sequritySection">Sequrity</button></li>
+        </ul>
+      </aside>
+      <main class="main">
+      <section class="overviewSection active" id="overviewSection">
+        <div class="websiteHealth">
+          <div class="toolsTitle">Website Health</div>
+          <!-- <div class="totalScoreWebsiteHealth"></div>
+          <div class="ScoreWebsiteHealth"></div> -->
+        </div>
+        <div class="websiteInfo">
+          <div class="performance">
+            <h3>performance</h3>
+            <span id="performanceScore">--</span>
+    <progress id="performanceBar" max="100" value="0"></progress>
+          </div>
+          <div class="accesbility">
+            <h3>Accessibility</h3>
+    <span id="accessibilityScore">--</span>
+    <progress id="accessibilityBar" max="100" value="0"></progress>
+          </div>
+          <div class="SEO">
+            <h3>SEO</h3>
+    <span id="seoScore">--</span>
+    <progress id="seoBar" max="100" value="0"></progress>
+          </div>
+          <div class="mobile">
+             <h3>Mobile</h3>
+    <span id="mobileScore">--</span>
+    <progress id="mobileBar" max="100" value="0"></progress>
+          </div>
+          <div class="UX-Desain">
+             <h3>UX Design</h3>
+    <span id="uxScore">--</span>
+    <progress id="uxBar" max="100" value="0"></progress>
+          </div>
+          <div class="codeQuality">
+               <h3>Code Quality</h3>
+    <span id="codeQualityScore">--</span>
+    <progress id="codeQualityBar" max="100" value="0"></progress>
+          </div>
+        </div>
+        <div class="priorityToFix">Priority to fix</div>
+        <div class="security">security</div>
+        <div class="noidea">no idea</div>
+      </section>
+
+<!-- =======================perfromance======================== -->
+      <section class="performanceSection" id="performanceSection">
+        <div class="performanceSection1">
+          <div class="performanceScoreAndVitalHealth">
+            <div class="performanceScore">
+              <!-- scor performance --> score performance
+            </div>
+            <div class="vitalHealth">
+              <!--bagian lts -->lts
+            </div>
+            <div class="vitalHealth">
+              <!--bagian inp -->inp
+            </div>
+            <div class="vitalHealth" id="vitalHealth3">
+              <!-- bagian cls -->cls
+            </div>
+          </div>
+          <div class="lodingSpeadAndServerResponse">
+            <div class="loadingSpeed">
+              <div class="fullyLoadedSpead">fully loaded spead</div>
+              <div class="pageLoadTime">page load time</div>
+            </div>
+          <div class="serverResponse">
+            <div class="ttfb">ttfb</div>
+            <div class="httpResponseTime">http rsponse</div>
+          </div>
+          </div>
+        </div>
+        <div class="performanceSection2">
+          <div class="imageOptimization">imageOptimization</div>
+          <div class="totalPageSize">totalPageSize</div>
+          <div class="numberOfRequest">numberOfRequest</div>
+        </div>
+      </section>
+
+<!-- ====================accesbility======================== -->
+      
+      <section class="accesbilitySection"  id="accesbilitySection">
+        <div class="accesbilityTotalScore">total score</div>
+        <div class="accesbilityThreatLevel">
+          <div class="accesbilityThreat" id="accesbilityThreatBorderRadius1">high</div>
+          <div class="accesbilityThreat">medium</div>
+          <div class="accesbilityThreat" id="accesbilityThreatBorderRadius2">low</div>
+        </div>
+      </section>
+
+<!-- ===========================seo================================ -->
+      <section class="SEOSection" id="SEOSection">
+         <div class="seoInfo"></div>   
+             
+      </section>
+
+
+ <!-- ========================mobile============================-->
+      <section class="mobileSection" id="mobileSection">
+       
+      </section>
+ <!-- ========================ux design===========================-->
+      <section class="ux-desainSection" id="ux-desainSection"></section>
+<!-- =========================code Quality========================== -->
+      <section class="code-qualitySection" id="code-qualitySection"></section>
+
+      <section class="priorityToFixSection" id="priorityToFixSection"></section>
+     
+<!-- ================security==================-->
+      <section class="sequritySection" id="sequritySection">
+        <div class="securtityTotalScore">security score
+         
+        </div>
+        <div class="securityInfo">
+          <div class="securityInfoTitle">security info</div>
+          <div class="securityInfoProblem">
+            <div class="securityProblem">https&tls
+              </div>
+            <div class="securityProblem">dns dan email sequrity</div>
+            <div class="securityProblem">cookies</div>
+            <div class="securityProblem">cors</div>
+            <div class="securityProblem">file upload security</div>
+            <div class="securityProblem">waf</div>
+            <div class="securityProblem">rate limit</div>
+            <div class="securityProblem">blacklist/malware</div>
+            <div class="securityProblem">api security
+            </div>
+            <div class="securityProblem">third party security</div>
+          </div>
+        </div>
+      </section>
+       </main>
+
+    </div>
+    <div class="navbarMobile">
+      <form action="/api/audit" class="input-url-mobile" id="mobileForm">
+        <input type="url" placeholder="Input your URL" required id="mobileURL"  name="website"/>
+        <button class="buttonSubmit" type="submit">Submit URL</button>
+      </form>
+    </div>
+
+<script src="asset/js/ProjectWebAutopsy.js" defer></script>
+<script type="module" src="asset/js/audit.js"></script>
+
+   
+  </body>
+</html>
