@@ -1,0 +1,90 @@
+.securitySection{
+    height: auto;
+    border: none;
+    display: grid;
+    box-sizing: border-box;
+    grid-template-columns: 1fr 3fr;
+    gap: 15px;
+}
+.securityTotalScore{
+    height: 83vh;
+    border-radius: 10px;
+    background-color: var(--warna-element);
+}
+.securityInfo{
+    display: flex;
+    height: auto;
+    flex-direction: column;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+.securityInfoTitle{
+    background-color: var(--warna-element);
+    border-top-left-radius:10px ;
+    border-top-right-radius:10px ;
+    width: 100%;
+    height: 50px;
+}
+.securityInfoProblem{
+   display: flex;
+   box-sizing: border-box;
+   overflow: auto;
+   flex-direction: column;
+   flex-wrap: wrap;
+   height: 425px;
+  
+}
+.securityProblem{
+   width: 250px;
+   border: 1px solid var(--warna-pembatas);
+   background-color: var(--warna-element);
+   overflow: auto;
+height: 100%;
+}
+/* Ukuran scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+/* Background scrollbar */
+::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+
+/* Bagian yang digeser (thumb) */
+::-webkit-scrollbar-thumb {
+  background: var(--warna-element);
+  border-radius: 10px;
+}
+
+/* Warna saat diarahkan kursor */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--warna-judul);
+}
+
+@media (max-width: 1000px){
+    .securtityTotalScore{
+        height: 100%;
+    }
+}
+@media (max-width: 680px){
+.securitySection{
+    grid-template-columns: 1fr;
+}
+
+.securityInfo{
+    height: 83vh;
+    flex-direction: row;
+}
+.securityInfoTitle{
+    height: 35px;
+}
+.securityInfoProblem{
+    height:auto;
+}
+.securityProblem{
+ width: 325px;
+}
+
+}

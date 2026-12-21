@@ -1,0 +1,242 @@
+.overviewSection {
+  flex: 1;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 3fr 3fr 2fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 15px;
+}
+.websiteHealth,
+.websiteInfo,
+.launchRediness,
+.performance,
+.priorityToFix {
+  width: 100%;
+  height: 100%;
+  background-color: var(--warna-element);
+  border-radius: 10px;
+  color: var(--warna-tulisan-putih);
+}
+.websiteInfo {
+  grid-row: 1 / 2;
+  grid-column: 2 / 4;
+  display: grid;
+  gap: 10px;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: var(--warna-background);
+}
+.accessibility,
+.security,
+.SEO,
+.mobile,
+.UX-Desain,
+.codeQuality{
+  width: 100%;
+  height: 100%;
+  background-color: var(--warna-element);
+  border-radius: 10px;
+  padding: 5px 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+
+
+/* nanti consider buat file terpisah untuk kode ini sampai dari sini sampai == */
+.websiteInfoFeaturesTitle{
+  font-weight: 600;
+  font-size: clamp(1rem,1vw,1.75rem);
+}
+
+.websiteInfoSCOREandBARandISSUESandSHOWMORE{
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.websiteinfoISSUESandSHOWMORE{
+  padding: 5px 10px;
+}
+.websiteinfoISSUESandSHOWMORE button{
+  font-size: 0.6em;
+  font-weight: 500;
+  width: auto;
+  height: auto;
+}
+.websiteInfoISSUES{
+  font-size: 0.7rem;
+}
+.websiteInfoScore{
+  font-size: clamp(2.5rem,1vw,3.5rem);
+}
+.websiteInfoBar{
+width: 90%;
+ }
+ .websiteInfoISSUEScritical{
+  color: var(--warna-scoring-indicator-bad);
+ }
+ .websiteInfoISSUESmedium{
+  color: var(--warna-scoring-indicator-medium);
+ }
+ .websiteInfoISSUESlow{
+  color: var(--warna-scoring-indicator-good);
+ }
+ .websiteinfoShowmore{
+  background-color: var(--warna-judul);
+  border:1.5px solid var(--warna-tulisan-putih);
+  border-radius: 5px;
+  color: var(--warna-tulisan-putih);
+ }
+
+ /* =========================== */
+/* bagian bar di overview di card performance */
+.progress-circle svg {
+  transform: rotate(-90deg);
+}
+
+.track {
+  fill: none;
+  stroke: var(--warna-pembatas);
+  stroke-width: 15;
+}
+
+.bar {
+  fill: none;
+  stroke: var(--warna-judul);
+  stroke-width: 15;
+  stroke-linecap: round;
+  transition: stroke-dashoffset .4s ease;
+}
+
+.label {
+  fill: var(--warna-tulisan-putih);
+  font-size: clamp(2rem,1vw,2.75rem);
+  font-weight: bold;
+  text-anchor: middle;
+  transform: rotate(90deg);
+  transform-origin: 75px 75px;
+}
+
+/*ini masuk ke card performance*/
+.performance,.priorityToFix,.websiteHealth,.launchRediness{
+  padding: 5px 10px;
+}
+.priorityToFix,.launchRediness{
+  overflow: auto;
+}
+.overviewTitle{
+  margin-bottom: 10px;
+  font-weight: 600;
+   font-size: clamp(1rem,1vw,1.75rem);
+}
+
+.performanceSCOREBARandISSUESandFEATURESanalysis{
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  height: auto;
+  width: auto;
+}
+.performanceISSUES{
+  font-size: 0.75em;
+}
+.performanceFEATURESanalysis{
+  display: grid;
+  font-size: 0.7rem;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows:  1fr 1fr ;
+  gap: 3px;
+}
+.performanceFeature{
+  background-color: var(--warna-pembatas);
+  border-radius: 5px;
+  display: grid;
+  grid-row: 2fr 2fr 1fr;
+}
+.performanceFeatureScoring{
+  font-size: clamp(0.8rem,2vw,2rem);
+  text-align: center;
+}
+.performanceFeatureIndicator{
+  text-align: center;
+  font-weight: 600;
+}
+.launchRedinessProblemList{
+  font-size: clamp(0.7rem,1vw,1.3rem);
+  transform: translateX(-25px);
+  overflow: auto;
+  width: 100%;
+  height: 75%;
+}
+.priorityToFixProblemList{
+   font-size: clamp(0.8rem,1.2vw,1.5rem);
+  transform: translateX(-15px);
+  overflow: auto;
+  width: 100%;
+  height:75%;
+}
+.priorityToFixProblemList li,.launchRedinessProblemList li{
+  margin-bottom: 5px;
+}
+.priorityToFixProblemListFrom{
+  background-color: var(--warna-judul);
+  border-radius: 10px;
+  height: 10px;
+  align-items: center;
+}
+.launchRedinessProblemListFrom{
+  color: var(--warna-tulisan-hitam);
+  background-color: var(--warna-tulisan-putih);
+  border-radius: 10px;
+  height: 10px;
+  align-items: center;
+}
+
+/*===============*/
+
+
+@media (max-width: 1020px) {
+  .overviewSection {
+    width: 100%;
+    height: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows:minmax(200px,1.5fr)3fr 2fr 2fr 1.5fr;
+  }
+  .websiteInfo {
+    grid-row: auto;
+    grid-column: auto;}
+}
+@media (min-width: 500px) and (max-width: 660px) {
+  .websiteInfo {
+    grid-row: auto;
+    grid-column: auto;
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr ;
+  }
+   .overviewSection {
+    width: 100%;
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows:minmax(250px, 2fr)2fr 2fr;
+  }}
+  @media (min-width: 660px) and (max-width: 1020px) {
+  .websiteInfo {
+    grid-row: auto;
+    grid-column: auto;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 1fr  1fr ;
+  }
+   .overviewSection {
+    width: 100%;
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows:minmax(250px, 2fr)2fr 2fr;
+  }}
+  @media (max-width: 450px){
+   .websiteInfo {
+    grid-row: auto;
+    grid-column: auto;
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr ;
+  }
+}

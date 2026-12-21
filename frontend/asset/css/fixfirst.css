@@ -1,0 +1,83 @@
+.fixfirstSection{
+  height: auto;
+ display: grid;
+ grid-template-columns: 1.5fr 2fr;
+ gap: 15px;
+}
+.prioritytofixContent{
+  height: 83vh;
+  background-color: var(--warna-element);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 5px 10px;
+  overflow: auto;
+}
+.prioritytofixContent p{
+  padding-bottom: 10px;
+   border-bottom: 1px solid var(--warna-tulisan-putih);
+}
+.performanceANDlaunchrediness{
+  height: 83vh;
+  border-radius: 10px;background: none;
+  display: grid;
+  grid-template-rows:1fr 1.5fr;
+  gap: 15px;
+}
+.performanceContent,.launchredinessContent{
+  border-radius: 10px;
+   background-color: var(--warna-element);
+}
+.performanceContent{
+  display: grid;
+  grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr  1fr;
+  font-size: clamp(0.7rem,1vw,2rem);
+  
+}
+.performanceContentScore{
+  padding: 2px 5px;
+}
+.launchredinessContent{
+  display: flex;
+  flex-direction: column;
+  padding: 5px 10px;
+  overflow: auto;
+}
+.priorityToFixAndLaunchredinessTitle{
+  font-size: clamp(1rem,1vw,1.75rem);
+  font-weight: 600;
+}
+.launchredinessProblemAndExplainSolution{
+ display: flex;
+ width: 100%;
+ height: 90%;
+  overflow: auto;
+ flex-direction: column;  
+}
+.launchredinessProblemAndExplainSolution p{
+border-bottom: 1px solid var(--warna-tulisan-putih);
+padding-bottom: 10px;
+}
+.problem{
+  font-size: clamp(1rem,1vw,1.8rem);
+}
+.solution,.explain{
+  font-size: clamp(0.8rem,0.9vw,1.4rem);
+}
+
+@media (max-width: 500px) {
+  .fixfirstSection{
+    grid-template-columns: 1fr;
+    grid-row: 1fr 2fr;
+  }
+  .performanceContent{
+     grid-template-rows:1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr  1fr;
+  height: 50vh;
+  }
+}
+
+
+
+

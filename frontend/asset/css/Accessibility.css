@@ -1,0 +1,52 @@
+.accessibilitySection{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.accessibilityTotalScore{
+    width: 100%;
+    height: 20vh;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    background-color: var(--warna-element);
+}
+.accessibilityThreatLevel{
+    width: 100%;
+    height: 63vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-sizing: border-box;
+    overflow: auto;
+}
+.accessibilityThreat{
+    width: 33.3%;
+    height: 100%;
+    background-color: var(--warna-element);
+    border: 1.5px solid var(--warna-pembatas);
+    overflow-x: hidden;
+    overflow-wrap: anywhere;
+    overflow-y: auto;
+}
+#accessibilityThreatBorderRadius2{
+    border-bottom-right-radius: 10px;
+}
+#accessibilityThreatBorderRadius1{
+    border-bottom-left-radius: 10px;
+}
+
+@media (max-width:500px) {
+   
+    .accessibilityThreatLevel{
+        grid-template-columns: 1fr;
+        /* flex-direction: column; */
+    }
+    .accessibilityThreat{
+        width: 100%;
+    }
+}

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+
+<button>malam</button>
+
+
+
+    <!-- untuk pengganti onclick dan addeventlistener click yg dimana kalo dipencet bisa munculin container atau element dan unyuk tutup bisa klik mana aja -->
+    <button commandfor="kotak" command="toggle-popover" id="tombol">klik saya</button>
+
+    <dialog id="kotak" popover="">
+      <button commandfor="kotak" command="hide-popover">klik tutup</button>
+    </dialog>
+<style>
+
+  #tombol{
+    anchor-name: --tombol;
+  }
+      #kotak {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        position:absolute ;
+        position-anchor: --tombol;
+        position-area: bottom; 
+        opacity: 1;
+        scale: 1;
+        transition: 300ms;       
+      }
+      @starting-style
+      {
+        #kotak{
+          height: 0px;
+          scale: 0.8;
+        }
+      }
+</style>
+
+    <!-- sama kek yang diatas cuma ini harus klik tutup biat hilang container nya -->
+    <button commandfor="kotakku" command="show-modal">klik saya</button>
+    <dialog id="kotakku">
+      <button commandfor="kotakku" command="close">klik tutup</button>
+    </dialog>
+
+    <style>
+      #kotakku {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+      }
+    </style>
+<button popovertarget="menu">Buka menu</button>
+
+<div id="menu" popover>
+  Ini isi popover
+</div>
+<button popovertarget="menu" popovertargetaction="toggle">
+  Toggle
+</button>
+<style>
+  [popover] {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+</style>
+
+
+<div class="cont"> <i class="fa-solid fa-skull" style="color: black;font-size: clamp(1.25rem, 2vw + 0.5rem, 2rem);"></i><i class="bx bx-search-alt" style="position: absolute; color: blueviolet; left: 2%;top: 3%;"></i>
+  
+  
+  <i class="bx bx-search" ></i></div>
+<i class="bx bx-phone-outgoing bx-remove-padding" style="color:#ff0000;"></i>
+<style>
+.cont{
+  width: 100px;
+  height: 100px;
+  
+}
+</style>
+
+
+
+<div class="webLogo">
+  <div class="logoSearch">
+ <i class="bx bx-search-alt" id="searchLogo"></i>
+ <i class="bx bx-code" id="codeLogo"></i>
+</div>
+  <div class="logoSkull">
+  <div class="logoSkullHead">
+  <div class="logoSkullAyes">
+  <div class="logoSkullAyesBall"></div>
+  <div class="logoSkullAyesBall">
+    <div class="logoskullayeball1"></div>
+  </div>
+  </div>
+  </div>
+  <div class="logoSkullMouth">
+    <div class="logoSkullToth"></div>
+    <div class="logoSkullToth"></div>
+  </div>
+</div>
+</div>
+
+<i class="bx bx-search-big-code"></i>
+
+
+<style>
+.webLogo{
+  width: 50px;
+  height: auto;
+  background-color: rgb(26, 101, 166);
+  align-items: center;
+  position: relative;
+  bottom: 10vh;
+}
+.logoSkull{
+  width: 50px;
+  height: 50px;
+  background-color: black;
+  display: grid;
+   border:1px solid #ff0000;
+  box-sizing: border-box;
+  padding-top: 5px;
+}
+.logoSkullHead{
+  width: 60%;
+  height: 100%;
+  margin: auto;
+  background-color: white;
+  border-radius: 50%;
+  box-sizing: border-box;
+  padding-top: 2px;
+  display: flex;
+}
+.logoSkullAyes{
+  width: 80%;
+  height: 50%;
+  background-color: white;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 50%;
+  gap: 2px;
+  box-sizing: border-box;
+}
+.logoSkullAyesBall{
+  width: 90%;
+  height: 90%;
+  background-color: black;
+  margin: auto;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.logoskullayeball1{
+  width: 30%;
+  height: 30%;
+  background-color: #ff0000;
+  margin: auto;
+  margin-top: 40%;
+  border-radius: 50%;
+}
+.logoSkullMouth{
+  width: 40%;
+  height: 50%;
+  margin: auto;
+  background-color: white;
+  transform: translateY(-100%);
+  border-bottom-right-radius: 3px;
+  border-bottom-left-radius: 3px;
+  display: flex;
+  justify-content: space-evenly;
+  box-sizing: border-box;
+  align-items: end;
+}
+.logoSkullToth{
+height: 50%;
+width: 20%;
+background-color: black;
+border-top-left-radius: 2px;
+border-top-right-radius: 2px;
+}
+#searchLogo{
+  color: rgb(158, 12, 249);
+  font-size: 1.7em;
+  transform: rotate(-20deg)
+  translateY(145%)translateX(28%)
+}
+#codeLogo{
+  color: #ff0000;
+  font-size: 0.5em;
+  transform:translateY(335%)translateX(-210%)
+}
+</style>
+
+<div class="websiteLogo">
+<div class="logo1"></div>
+<div class="logo2"></div>
+<div class="logo3"></div>
+<div class="logo4"></div>
+</div>
+<style>
+.websiteLogo{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 5px solid rgb(97, 97, 97);
+  background-color: rgb(0, 1, 14);
+  display: flex;
+  position: relative;
+  justify-content: space-around;
+}
+.logo1,.logo4{
+  width: 10%;
+  height: 50%;
+  background-color: rgb(158, 12, 249);;
+ position: relative;
+ bottom: -25%;
+}
+.logo2{
+  transform: rotate(17deg);
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 70px;
+}
+.logo3{
+  transform: rotate(-17deg);
+    border-top-left-radius:100px;
+    border-bottom-left-radius: 70px;
+}
+.logo4{
+  transform: translateX(-30%);
+    border-bottom-left-radius:100px;
+      border-top-right-radius:100px;
+       transform: rotate(12deg);
+}
+.logo1{
+  transform: translateX(30%);
+  transform: rotate(-12deg);
+  border-bottom-right-radius:100px;
+  border-top-left-radius:100px;
+}
+.logo2,.logo3{
+  width: 10%;
+  height: 100%;
+  background-color: rgb(158, 12, 249);;
+}
+</style>
+
+
+<!-- 
+<div class="websiteLogo">
+<div class="logo1"></div>
+<div class="logo2"></div>
+<div class="logo3"></div>
+<div class="logo4"></div>
+</div>
+<style>
+  
+.websiteLogo{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 5px solid rgb(97, 97, 97);
+  background-color: rgb(0, 1, 14);
+  display: flex;
+  position: relative;
+  justify-content: space-around;
+}
+.logo1,.logo4{
+  width: 10%;
+  height: 80%;
+  background-color: rgb(158, 12, 249);;
+}
+.logo2{
+  transform: rotate(20deg);
+  border-top-left-radius: 50px;
+  border-bottom-right-radius: 70px;
+}
+.logo3{
+  transform: rotate(-20deg);
+    border-top-right-radius:50px;
+    border-bottom-left-radius: 70px;
+}
+.logo4{
+  transform: translateX(-30%);
+    border-bottom-left-radius:100px;
+      border-top-right-radius:100px;
+       transform: rotate(12deg);
+}
+.logo1{
+  transform: translateX(30%);
+  transform: rotate(-12deg);
+  border-bottom-right-radius:100px;
+  border-top-left-radius:100px;
+}
+.logo2,.logo3{
+  width: 10%;
+  height: 70%;
+  background-color: rgb(158, 12, 249);
+  position :relative;
+  top: 20px;
+}
+</style> -->
+
+<button class="ldmode">lightmode/darkmode</button>
+
+<style>
+  body.active{
+    color: white;
+    background-color: black;
+  }
+</style>
+<img src="" alt="" srcset="">
+
+
+<script>
+
+const ldmode=document.querySelector('ldmode')
+ldmode.addEventListener('click',()=>{
+document.classlist.toggle(body.active)
+})
+
+
+
+
+
+
+
+
+function saya(a,b){
+  let saya1=3000
+  return setTimeout(() => {
+    let hasil=a+b
+  }, 3000);
+  console.log(hasil)
+}
+let say=saya(1,2)
+console.log(say)
+
+age =37
+console.log(age)
+
+let rawr;
+rawr=20
+console.log(rawr)
+
+const rawur={name:'rawuer',age:3}
+rawur.name='budi'
+console.log(rawur)
+
+umur=25
+
+console.log(String(umur))
+console.log(typeof String(25))
+
+
+let tambah=10;
+let dua=tambah+=5
+console.log(dua)
+console.log(tambah)
+ let kurang=tambah>=10?'benra':'salah'
+
+console.log('wah'||'world')
+console.log(kurang)
+
+function namamu(nama,pesan){
+  return pesan('halo nama kamu'+nama)
+}
+namamu('budi',function(ll){
+  console.log(ll)
+})
+
+
+
+// function umur(age,teks){
+//   teks('umur saya '+age)
+// }
+// let aku=umur(20,function (params) {
+//   console.log(params)
+// })
+
+function umurmu(age, teks) {
+  teks("umur saya " + age);
+}
+
+let aku = umurmu(20, function(params) {
+  console.log(params);
+});
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </body>
