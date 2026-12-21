@@ -1,6 +1,9 @@
+<<<<<<< HEAD
 # Web Autopsy
 
 ## Analyze websites. Discover problems. Understand what needs fixing.
+
+**Web Autopsy is my first SaaS project, built from scratch with AI assistance.**
 
 **Web Autopsy is a web application designed to inspect websites and identify potential issues related to performance, accessibility, SEO, security, and overall website quality.**
 
@@ -101,3 +104,7 @@
 
 
 
+=======
+# Project-Web-Autopsy
+my first saas that i bulid from starch with ai for help
+>>>>>>> origin/main
