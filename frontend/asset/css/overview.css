@@ -89,6 +89,8 @@ width: 90%;
   color: var(--warna-tulisan-putih);
  }
 
+/* =============bagian website health=========== */
+
  /* =========================== */
 /* bagian bar di overview di card performance */
 .progress-circle svg {
@@ -118,6 +120,21 @@ width: 90%;
   transform-origin: 75px 75px;
 }
 
+/* overview */
+
+.websiteHealth{
+  overflow: auto;
+}
+.websiteHealthAnalysis{
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  grid-template-rows: 1fr;
+  gap: 5px;
+}
+.websiteHealthPresentageProblemAndComment{
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
 /*ini masuk ke card performance*/
 .performance,.priorityToFix,.websiteHealth,.launchRediness{
   padding: 5px 10px;
@@ -161,13 +178,8 @@ width: 90%;
   text-align: center;
   font-weight: 600;
 }
-.launchRedinessProblemList{
-  font-size: clamp(0.7rem,1vw,1.3rem);
-  transform: translateX(-25px);
-  overflow: auto;
-  width: 100%;
-  height: 75%;
-}
+
+/*===============bagian priority to fix problem list================*/
 .priorityToFixProblemList{
    font-size: clamp(0.8rem,1.2vw,1.5rem);
   transform: translateX(-15px);
@@ -179,17 +191,27 @@ width: 90%;
   margin-bottom: 5px;
 }
 .priorityToFixProblemListFrom{
-  background-color: var(--warna-judul);
+  background-color: var(--warna-pendukung);
+  border-radius: 10px;
+  height: 10px;
+  align-items: center;
+  padding-bottom: 3px;
+  margin-left: 5px;
+}
+/*===============bagian launch rediness problem list================*/
+.launchRedinessProblemListFrom{
+  color: var(--warna-tulisan-hitam);
+  background-color: var(--warna-pendukung);
   border-radius: 10px;
   height: 10px;
   align-items: center;
 }
-.launchRedinessProblemListFrom{
-  color: var(--warna-tulisan-hitam);
-  background-color: var(--warna-tulisan-putih);
-  border-radius: 10px;
-  height: 10px;
-  align-items: center;
+.launchRedinessProblemList{
+  font-size: clamp(0.7rem,1vw,1.3rem);
+  transform: translateX(-25px);
+  overflow: auto;
+  width: 100%;
+  height: 75%;
 }
 
 /*===============*/

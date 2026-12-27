@@ -59,11 +59,71 @@
 border-bottom: 1px solid var(--warna-tulisan-putih);
 padding-bottom: 10px;
 }
+
+
+.priorityToFixAnalysis{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 90%;
+  overflow: auto;
+  padding-top: 10px;
+  gap: 10px;
+}
+.priorityToFix-problemExplainSolution{
+   font-size: clamp(0.7rem,1vw,1.8rem);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--warna-tulisan-putih);
+  justify-content: space-between;
+  display: flex;
+  flex-direction:row;
+}
+.priorityToFix-problemExplainSolution button{
+  background-color: var(--warna-judul);
+  color: var(--warna-tulisan-putih);
+  border-radius: 5px;
+  padding: 2px 5px;
+  border: none;
+  
+}
+.Button-priorityToFix-problemExplainSolutionButton{
+  anchor-name: --Button-priorityToFix-problemExplainSolution;
+}
+.priorityToFix-ExplainSolution{
+  width: 20vw;
+  height: 20vh;
+  background-color: var(--warna-elementPadaNavbar);
+  border: 1px solid var(--warna-judul);
+  border-radius: 10px;
+  color: var(--warna-tulisan);
+  padding: 1rem;
+  opacity: 1;
+   transition: 300ms;
+    position-anchor: --Button-priorityToFix-problemExplainSolution;
+    position-area: bottom left;
+}
+@starting-style{
+  .priorityToFix-ExplainSolution{
+    height: 0vh;
+    opacity: 0;
+ }
+}
+.priorityToFix-explain,.priorityToFix-solution{
+    font-size: clamp(1rem,1vw,1.8rem);
+    font-weight: 600;
+}
+.priorityToFixSeverity{
+  padding: 2px;
+  background-color: var(--warna-scoring-indicator-bad);
+  border-radius: 10px;
+  margin-left: 5px;
+}
 .problem{
   font-size: clamp(1rem,1vw,1.8rem);
 }
 .solution,.explain{
   font-size: clamp(0.8rem,0.9vw,1.4rem);
+   font-weight: 500;
 }
 
 @media (max-width: 500px) {
@@ -77,7 +137,3 @@ padding-bottom: 10px;
   height: 50vh;
   }
 }
-
-
-
-

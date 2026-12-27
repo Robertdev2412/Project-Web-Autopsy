@@ -63,6 +63,21 @@
     border-right: 3px solid var(--warna-pendukung);
     font-size: 1.2rem;
 }
+.toolBox button{
+    background: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border:none ;
+    text-decoration: none;
+    transition: 300ms;
+}
+.toolBox button:hover{
+    border: 3px solid var(--warna-pendukung);
+    border-radius: 5px;
+    background-color: var(--warna-tulisan-hitam);
+    font-size: 1.2rem;
+}
 
 @media (max-width: 930px) {
   .add-tools {

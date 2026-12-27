@@ -6,26 +6,31 @@ import ipaddr from "ipaddr.js";
 function isPublicIP(address) {
     try {
         const parsed = ipaddr.process(address);
-
-        // Hanya menerima alamat unicast.
-        // Private, loopback, link-local, multicast,
-        // reserved dan alamat khusus lainnya ditolak.
         return parsed.range() === "unicast";
-
     } catch {
         return false;
     }
 }
 
-export async function validatePublicHost(hostname) {
-
-    const host = hostname
+function normalizeHostname(hostname) {
+    let host = hostname
         .toLowerCase()
         .replace(/\.$/, "");
+
+    if (host.startsWith("[") && host.endsWith("]")) {
+        host = host.slice(1, -1);
+    }
+    return host;
+}
+
+export async function resolvePublicHost(hostname) {
+
+    const host = normalizeHostname(hostname);
 
     if (
         !host ||
         host === "localhost" ||
+        host === "local" ||
         host.endsWith(".localhost") ||
         host.endsWith(".local")
     ) {
@@ -41,10 +46,14 @@ export async function validatePublicHost(hostname) {
             throw new Error("Non-public IP is not allowed");
         }
 
-        return true;
+        return {
+            hostname: host,
+            addresses: [{
+                address: host,
+                family: ipType
+            }]
+        };
     }
-
-    // Jika berupa domain, lakukan DNS resolution.
     let addresses;
 
     try {
@@ -60,13 +69,29 @@ export async function validatePublicHost(hostname) {
         throw new Error("No IP address found");
     }
 
+    const publicAddresses = [];
+
     // Semua hasil DNS harus aman.
     for (const address of addresses) {
 
         if (!isPublicIP(address.address)) {
             throw new Error("Unsafe destination detected");
         }
+
+        publicAddresses.push({
+            address: address.address,
+            family: address.family
+        });
     }
 
+    return {
+        hostname: host,
+        addresses: publicAddresses
+    };
+}
+
+export async function validatePublicHost(hostname) {
+    await resolvePublicHost(hostname);
     return true;
 }
+
